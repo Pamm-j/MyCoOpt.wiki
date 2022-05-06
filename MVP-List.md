@@ -36,4 +36,4 @@ REMy Co-opt, an REI Co-op clone, is a e-commerce store focused on selling high q
 * The search bar is in the center of the top of the page. 
 * Below the search bar are dropdowns for different categories. 
 
-## 7. Production Readme
+## 7. Production README
