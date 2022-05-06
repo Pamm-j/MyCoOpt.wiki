@@ -1,14 +1,14 @@
 REMy Co-opt, an REI Co-op clone, is a e-commerce store focused on selling high quality outdoor equipment. REMy focuses on my personal interests of cycling and travel. 
 
-1. Heroku Hosting (1 days)
-2. User Authentication (2 days)
+## 1. Heroku Hosting (1 days)
+## 2. User Authentication (2 days)
 Splash page will have a Sign-Up or Sign-In page for users.
 A user can create a new account, sign in to an established account or log out of that account.
 A demo log-in is available. 
 Users are greeted by name upon logging in in the top right corner of the page. 
 Error messages are shown if a user enters incorrect information into the login page. These messages do not persist. 
 
-3. Displayed Products (2 days)
+# 3. Displayed Products (2 days)
 Landing page should render advertisements for cycling.
 After scrolling down, "Shop top categories" will have product categories for sale. 
 Categories can be clicked on to go to each category's page. 
