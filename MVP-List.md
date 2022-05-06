@@ -10,7 +10,7 @@ REMy Co-opt, an REI Co-op clone, is a e-commerce store focused on selling high q
 * Users are greeted by name upon logging in in the top right corner of the page. 
 * Error messages are shown if a user enters incorrect information into the login page. These messages do not persist. 
 
-## 3. Displayed Products (2 days)
+## 3. Product Listings (2 days)
 * Landing page should render advertisements for cycling.
 * After scrolling down, "Shop top categories" will have product categories for sale. 
 * Categories can be clicked on to go to each category's page. 
@@ -35,3 +35,5 @@ REMy Co-opt, an REI Co-op clone, is a e-commerce store focused on selling high q
 * Users can search for products by their name or category. 
 * The search bar is in the center of the top of the page. 
 * Below the search bar are dropdowns for different categories. 
+
+## 7. Production Readme
