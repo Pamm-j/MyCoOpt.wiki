@@ -1,0 +1,73 @@
+# REMy Co-opt Sample State
+{ 
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        email: 'letsGoHiking@thePeaks.com',
+        fullName: 'Lizzy Bennet', 
+      },
+      2: {
+        id: 2,
+        email: 'letsGoBiking@marin.com',
+        fullName: 'Jane Ironfeild', 
+      }
+    },
+    gear: {
+      1: {
+        id: 1,
+        name: 'Giant Talon 2',
+        categoryId: 1,
+        description: '...',
+        imageUrl: '...',
+        price: 735,
+        inventory: 5,
+        size: 'medium',
+        color: 'Concrete'
+      }
+    },
+    categories: {
+      1: {
+        id: 1,
+        title: 'Cycling',
+        description: '...'
+      }, 
+      2: {
+        id: 2,
+        title: 'Travel',
+        description: '...'
+      }
+    },
+    reviews: {
+      1: {
+        id: 1,
+        reviewerId: 2,
+        gearId: 1,
+        title: 'It Shreds the Trail',
+        body: '...',
+        rating: 5
+      },
+    },
+    cartItems: {
+      1: {
+        id: 1,
+        gearQuantity: 1,
+        gear: 1,
+        shopperId: 1,
+      },
+      2: {
+        id: 2,
+        gearQuantity: 3,
+        gear: 2,
+        shopperId: 1,
+      },
+    },
+  },
+  ui: {
+    modal: true/false,
+  },
+  errors: {
+    login: ['Incorrect username or password.']
+  },
+  session: { currentUserId: 2 }
+}
