@@ -1,6 +1,6 @@
 # REMy Co-opt Sample State
 
-
+```javascript
 { 
   entities: {
     users: {
@@ -73,3 +73,4 @@
   },
   session: { currentUserId: 2 }
 }
+```
