@@ -7,9 +7,9 @@
     * if logged in, the sign in/sign up buttons will show an avatar instead
 * `/signup`
   * SessionForm
-* /category
+* `/category`
   * CategoryIndex
-* /category/:categoryId
+* `/category/:categoryId`
   * CategoryShow
 * `/gear/:gearId`
   * ItemShow
