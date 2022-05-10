@@ -16,5 +16,5 @@
   * ReviewForm (can only submit form if logged in)
   * ReviewIndex
   * ReviewIndexItem
-* /cart
+* `/cart`
   * CartIndex
