@@ -1,7 +1,7 @@
 # REMy MVP List
 REMy Co-opt, an REI Co-op clone, is a e-commerce store focused on selling high quality outdoor equipment. REMy focuses on my personal interests of cycling and travel. 
 
-## 1. Heroku Hosting (1 days)
+## 1. Heroku Hosting (0.5 days)
 
 ## 2. User Authentication (2 days)
 * Splash page will have a Sign-Up or Sign-In page for users.
@@ -31,9 +31,9 @@ REMy Co-opt, an REI Co-op clone, is a e-commerce store focused on selling high q
 * Items can only be deleted by their original poster. 
 
 
-## 6. Search Feature (3 days)
+## 6. Search Feature (2 days)
 * Users can search for products by their name or category. 
 * The search bar is in the center of the top of the page. 
 * Below the search bar are dropdowns for different categories. 
 
-## 7. Production README
+## 7. Production README (0.5 days)
