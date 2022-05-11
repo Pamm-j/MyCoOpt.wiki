@@ -21,11 +21,10 @@ column name   | data type | details
 `name`        | string    | not null, indexed, unique
 `category_id` | integer   | not null
 `description` | text      | not null
-`image_url`   | text      | not null
 `price`       | float     | not null
 `inventory`   | integer   | not null
-`size`        | integer   |
-`color`       | integer   |
+`size`        | string    |
+`color`       | string    |
 `created_at`  | datetime  | not null
 `updated_at`  | datetime  | not null
 * index on `id`
@@ -38,8 +37,6 @@ column name   | data type | details
 `id`          | integer   | not null, primary key
 `title`       | string    |
 `description` | text      |
-`reviewer_id` | integer   | not null, indexed, foreign key
-`gear_id`     | integer   | not null, indexed, foreign key
 `created_at`  | datetime  | not null
 `updated_at`  | datetime  | not null
 
