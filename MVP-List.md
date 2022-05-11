@@ -28,8 +28,7 @@ REMy Co-opt, an REI Co-op clone, is a e-commerce store focused on selling high q
 * After logging in, a user can rate or review equipment. 
 * Users can make many reviews. 
 * Items can be reviewed by many users. 
-* Items can only be deleted by their original poster. 
-
+* Items can only be deleted or updated by their original poster.
 
 ## 6. Search Feature (2 days)
 * Users can search for products by their name or category. 
