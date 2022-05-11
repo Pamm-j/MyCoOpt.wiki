@@ -24,9 +24,8 @@
 * `POST /api/cart_items` - creates a cart item
 * `PATCH /api/cart_items/:id` - edits a cart item
 * `DELETE /api/cart_items/:id` - removes a cart item
-* `GET` /api/cart_items/:user_id
-  * gets a users cart items
+* `GET /api/cart_items/:user_id` - gets a users cart items
 
-### categories
+### `categories`
 * `GET /api/categories` - returns all relevant categories
 * `GET /api/categories/:id` - returns a specific category
