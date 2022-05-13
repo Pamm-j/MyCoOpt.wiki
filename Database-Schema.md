@@ -1,4 +1,4 @@
-# REMy Co-opt Database Schema
+# My Co-opt Database Schema
 
 ## `users`
 column name       | data type | details
