@@ -16,7 +16,7 @@
 * `/category/:categoryId`
   * CategoryIndexList
   * CategoryShow
-* `/gear/:gearId`
+* `/equipment/:equipmentId`
   * CategoryIndexList
   * ItemShow
   * ReviewForm (can only submit form if logged in)
