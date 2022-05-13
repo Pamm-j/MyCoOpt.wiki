@@ -14,7 +14,7 @@ column name       | data type | details
 * index on `email`, unique: true
 * `users` have many `reviews`
 
-## `gear`
+## `equipment`
 column name   | data type | details
 --------------|-----------|-----------------------
 `id `         | integer   | not null, indexed, primary key
@@ -29,7 +29,7 @@ column name   | data type | details
 `updated_at`  | datetime  | not null
 * index on `id`
 * index on `name`, unique: true
-* `gear` have many `reviews`
+* `equipment` have many `reviews`
 
 ## `categories`
 column name   | data type | details
@@ -45,7 +45,7 @@ column name   | data type | details
 --------------|-----------|-----------------------
 `id`          | integer   | not null, primary key
 `reviewer_id` | integer   | not null, indexed, foreign key
-`gear_id`     | integer   | not null, indexed, foreign key
+`equipment_id`| integer   | not null, indexed, foreign key
 `title`       | string    |
 `body`        | text      |
 `rating`      | integer   | not null
@@ -54,20 +54,20 @@ column name   | data type | details
 * index on `reviewer_id`
 * index on `product_id`
 * Reviews belong to a `user`
-* Reviews belong to a piece of `gear`
+* Reviews belong to a piece of `equipment`
 * `reviewer_id` references `users` table
-* `gear_id` references `gear` table
+* `equipment_id` references `equipment` table
 
 
 ## `cart_items`
-column name      | data type | details
------------------|-----------|-----------------------
-`id `            | integer   | not null, primary key
-`gear_quantitiy` | integer   | not null
-`gear_id`        | integer   | not null, indexed, foreign key
-`shopper_id`     | integer   | not null, indexed, foreign key
-`created_at`     | datetime  | not null
-`updated_at`     | datetime  | not null
+column name          | data type | details
+---------------------|-----------|-----------------------
+`id `                | integer   | not null, primary key
+`equipment_quantity` | integer   | not null
+`equipment_id`       | integer   | not null, indexed, foreign key
+`shopper_id`         | integer   | not null, indexed, foreign key
+`created_at`         | datetime  | not null
+`updated_at`         | datetime  | not null
 
 * `shopper_id` references `users` table
-* `gear_id` references `gear` table
+* `equipment_id` references `equipment` table
