@@ -15,7 +15,7 @@
         fullName: 'Jane Ironfeild', 
       }
     },
-    gear: {
+    equipment: {
       1: {
         id: 1,
         name: 'Giant Talon 2',
@@ -44,7 +44,7 @@
       1: {
         id: 1,
         reviewerId: 2,
-        gearId: 1,
+        equipmentId: 1,
         title: 'It Shreds the Trail',
         body: '...',
         rating: 5
@@ -53,14 +53,14 @@
     cartItems: {
       1: {
         id: 1,
-        gearQuantity: 1,
-        gear: 1,
+        equipmentQuantity: 1,
+        equipment: 1,
         shopperId: 1,
       },
       2: {
         id: 2,
-        gearQuantity: 3,
-        gear: 2,
+        equipmentQuantity: 3,
+        equipment: 2,
         shopperId: 1,
       },
     },
