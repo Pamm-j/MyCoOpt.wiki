@@ -10,13 +10,13 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-### `equipment`
-* `GET /api/equipment` - returns all relevant pieces of equipment
-* `GET /api/equipment/:id` - returns a specific equipment
-  * equipment will also display all the reviews on that item's show page
+### `products`
+* `GET /api/products` - returns all relevant products
+* `GET /api/products/:id` - returns a specific product
+  * product will also display all the reviews on that item's show page
 
 ### `reviews`
-* `POST /api/equipment/:id/reviews` - creates a review for an item
+* `POST /api/products/:id/reviews` - creates a review for an item
 * `PATCH /api/reviews/:id` - edits a review
 * `DELETE /api/reviews/:id` - deletes a review
 
