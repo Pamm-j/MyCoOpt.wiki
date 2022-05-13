@@ -25,7 +25,7 @@ My Co-opt, an REI Co-op clone, is a e-commerce store focused on selling high qua
 * The cart is visible in the top right corner and displays the number of items in the cart. 
 
 ## 5. Ratings/Reviews (2 days) 5/23/2022 - 5/24/2022
-* After logging in, a user can rate or review equipment. 
+* After logging in, a user can rate or review products. 
 * Users can make many reviews. 
 * Items can be reviewed by many users. 
 * Items can only be deleted or updated by their original poster.
