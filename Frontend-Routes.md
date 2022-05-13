@@ -1,7 +1,7 @@
-# Header Components
+# My Co-opt Header Components
   * Greeting
 
-# REMy Frontend Routes
+# My Co-opt Frontend Routes
 * `/`
   * CategoryIndexList
   * Splash
