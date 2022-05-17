@@ -35,8 +35,8 @@ column name   | data type | details
 column name   | data type | details
 --------------|-----------|-----------------------
 `id`          | integer   | not null, primary key
-`title`       | string    |
-`description` | text      |
+`title`       | string    | not null
+`description` | text      | not null
 `created_at`  | datetime  | not null
 `updated_at`  | datetime  | not null
 
