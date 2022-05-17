@@ -29,6 +29,7 @@ column name   | data type | details
 `updated_at`  | datetime  | not null
 * index on `id`
 * index on `name`, unique: true
+* Products belong to a `category`
 * a `product` have many `reviews`
 
 ## `categories`
@@ -39,7 +40,7 @@ column name   | data type | details
 `description` | text      | not null
 `created_at`  | datetime  | not null
 `updated_at`  | datetime  | not null
-
+* A category has many `products`
 ## `reviews`
 column name   | data type | details
 --------------|-----------|-----------------------
