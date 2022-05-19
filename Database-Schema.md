@@ -13,6 +13,7 @@ column name       | data type | details
 * index on `session_token`, unique: true
 * index on `email`, unique: true
 * `users` have many `reviews`
+* `users` have many `cart_items`
 
 ## `products`
 column name   | data type | details
