@@ -67,9 +67,9 @@ column name          | data type | details
 `product_quantity`   | integer   | not null
 `product_id`         | integer   | not null, indexed, foreign key
 `shopper_id`         | integer   | not null, indexed, foreign key
-`size`               | string    | not null, indexed, foreign key
-`color`              | string    | not null, indexed, foreign key
-`delivery_type`      | string    | not null, indexed, foreign key
+`size`               | string    | not null
+`color`              | string    | not null
+`delivery_type`      | string    | not null
 `created_at`         | datetime  | not null
 `updated_at`         | datetime  | not null
 
