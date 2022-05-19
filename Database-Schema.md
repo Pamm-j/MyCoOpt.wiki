@@ -63,10 +63,13 @@ column name   | data type | details
 ## `cart_items`
 column name          | data type | details
 ---------------------|-----------|-----------------------
-`id `                | integer   | not null, primary key
+`id`                 | integer   | not null, primary key
 `product_quantity`   | integer   | not null
 `product_id`         | integer   | not null, indexed, foreign key
 `shopper_id`         | integer   | not null, indexed, foreign key
+`size`               | string    | not null, indexed, foreign key
+`color`              | string    | not null, indexed, foreign key
+`delivery_type`      | string    | not null, indexed, foreign key
 `created_at`         | datetime  | not null
 `updated_at`         | datetime  | not null
 
